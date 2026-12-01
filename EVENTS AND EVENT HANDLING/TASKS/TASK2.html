@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body, html{
+            height: 100%;
+            width: 100%;
+        }
+        #main{
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+width: 100%;
+height: 100%;
+background-color: gray;
+        }
+        .profile{
+            border: 1px solid #e3e3e3;
+            margin-bottom: 7px;
+            /* this hides the extra part that is spilled out of the profile div's circular shape */
+            overflow: hidden;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+background-color: lightsteelblue;
+        }
+        .profile img{
+            height: 100%;
+            width: 100%;
+            /* this command ensures that the image fits the profile div's circle */
+            object-fit: cover;
+        }
+        .card h5{
+            margin-top: 3px;
+        }
+        .card p{
+            font-size: 12px;
+            margin: 10px;
+        }
+        .card{
+            padding: 20px;
+            border: 1px solid #e3e3e3;
+            display: inline-block;
+            margin-top: 40px;
+            max-width: 300px;
+            color: white;
+            border-radius: 10px;
+        }
+        input{
+            display: block;
+            margin: 2px 2px 2px 2px;
+        }
+    </style>
+</head>
+<body>
+    <div id="main">
+        <form> <!--whenever a form is submitted in a browser, the form/page reloads automatically, and changes made by javascript are removed automatically when a page reloads-->
+            <input type="text" placeholder="profile pic">
+            <input type="text" placeholder="name">
+            <input type="text" placeholder="occupation">
+            <input type="text" placeholder="info">
+            <input type="submit">
+        </form>
+
+
+        <!--THIS PART OF THE CODE IS ALREADY TAKEN CARE OF IN THE JS FILE-->
+        <!--<div class="card">
+            <div class="profile">
+                <img src="https://plus.unsplash.com/premium_photo-1690407617542-2f210cf20d7e?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cGVyc29ufGVufDB8fDB8fHww">
+            </div>
+            <h3>YOUR NAME</h3>
+            <h5>YOUR JOB</h5>
+            <P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos ducimus nesciunt commodi molestiae, adipisci non itaque. Ducimus, sunt. Nemo cum assumenda id odit.</P>
+        </div>-->
+
+
+    </div>
+    <script src="TASK3.js"></script> 
+</body>
+</html>
